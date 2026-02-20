@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(233, 47%, 7%) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    display: flex;
+    max-width: 1000px;
+    overflow: hidden;
+    border-radius: 10px;
+    align-items: stretch;
+}
+
+.content {
+    background-color: hsl(244, 37%, 16%) ;
+}
+
+.img{
+    background-image: url("image-header-mobile.jpg");
+    background-image: url("image-header-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: hsl(277, 64%, 61%) ;
+    background-blend-mode: multiply;
+    width: 100%;
+    min-height: 100%;
+}
+
+.content .img {
+    flex: 1;  
+}
+
+.h1{ 
+    color:  hsl(0, 0%, 100%);
+    padding: 50px 80px 0 60px;
+    font-family: Inter , legand deca  ;
+}
+
+.insights{
+    color:hsl(277, 64%, 61%) ;
+}
+
+.p1{
+    color: hsla(0, 0%, 100%, 0.75) ;
+    padding-left: 60px;
+    padding-right: 80px;
+    margin-top: 30px;
+    line-height: 1.6;
+    font-family: Inter , legand deca  ;
+    font-size: 15px;
+}
+
+.stats{
+    display: flex;
+    gap: 40px;
+    padding-left: 60px;
+    padding-right: 80px;
+    padding-bottom: 50px;
+    margin-top: 60px;
+}
+
+.h2{
+   color: hsl(0, 0%, 100%) ;
+   font-family: Inter , legand deca  ;
+   font-size: 20px;
+}
+
+.p2 {
+    color:hsla(0, 0%, 100%, 0.6) ;
+    font-family: Inter , legand deca  ;
+    font-size: 15px;
+}
+
+
+
+   
+
+
+
